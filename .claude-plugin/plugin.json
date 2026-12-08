@@ -1,0 +1,16 @@
+{
+  "name": "maglr-figma-designer",
+  "version": "1.6.0",
+  "description": "Design Maglr publications in Figma that land well in Maglr: format and scene choice, Brand-ready foundation, viewer chrome and safe zones, motion, components, import-friendly frames and Build notes per spread.",
+  "author": {
+    "name": "Maglr"
+  },
+  "keywords": [
+    "maglr",
+    "figma",
+    "design",
+    "vertical swipe",
+    "brand",
+    "build notes"
+  ]
+}

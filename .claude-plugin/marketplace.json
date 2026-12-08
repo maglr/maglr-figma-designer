@@ -1,0 +1,14 @@
+{
+  "name": "maglr",
+  "owner": {
+    "name": "Maglr"
+  },
+  "description": "Agent skills for designing Maglr publications.",
+  "plugins": [
+    {
+      "name": "maglr-figma-designer",
+      "source": "./",
+      "description": "Design Maglr publications in Figma that land well in Maglr: format and scene choice, Brand-ready foundation, viewer chrome and safe zones, motion, components, import-friendly frames and Build notes per spread."
+    }
+  ]
+}
